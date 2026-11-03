@@ -13,6 +13,7 @@
 | 기능 ID | 기능명 | API |
 | --- | --- | --- |
 | [AUTH_SIGNIN_001](auth/AUTH_SIGNIN_001.md) | 일반 로그인 | `POST /api/v1/auth/sign-in` |
+| [AUTH_SOCIAL_SIGNIN_001](auth/AUTH_SOCIAL_SIGNIN_001.md) | 소셜 로그인 (인가 코드) | `POST /api/v1/auth/sign-in/{provider}` |
 | [AUTH_SIGNOUT_001](auth/AUTH_SIGNOUT_001.md) | 로그아웃 | `POST /api/v1/auth/sign-out` |
 | [AUTH_REISSUE_001](auth/AUTH_REISSUE_001.md) | 인증 토큰 재발급 | `POST /api/v1/auth/reissue` |
 
