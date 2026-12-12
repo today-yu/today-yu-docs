@@ -27,6 +27,7 @@
 | [MEMBER_ME_001](member/MEMBER_ME_001.md) | 내 정보 조회 | `GET /api/v1/members/me` |
 | [MEMBER_PASSWORD_RESET_ISSUE_001](member/MEMBER_PASSWORD_RESET_ISSUE_001.md) | 비밀번호 초기화 인증 코드 발급 | `POST /api/v1/auth/password-reset-verification/issue` |
 | [MEMBER_PASSWORD_CHANGE_001](member/MEMBER_PASSWORD_CHANGE_001.md) | 비밀번호 변경 | `PATCH /api/v1/members/password` |
+| [MEMBER_WITHDRAWAL_001](member/MEMBER_WITHDRAWAL_001.md) | 회원 탈퇴 | `POST /api/v1/members/me/withdrawal` |
 
 ### Info
 
