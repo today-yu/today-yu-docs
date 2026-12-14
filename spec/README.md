@@ -36,6 +36,7 @@
 | [INFO_LIST_001](info/INFO_LIST_001.md) | 정보 목록 조회 | `GET /api/v1/infos` |
 | [INFO_DETAIL_001](info/INFO_DETAIL_001.md) | 정보 상세 조회 | `GET /api/v1/infos/{infoId}` |
 | [INFO_POPULAR_LIST_001](info/INFO_POPULAR_LIST_001.md) | 최근 인기 정보 조회 | `GET /api/v1/infos/popular` |
+| [INFO_TODAY_LIST_001](info/INFO_TODAY_LIST_001.md) | 오늘의 정보 조회 | `GET /api/v1/infos/today` |
 | [INFO_UPDATE_REQUEST_LIST_001](info/INFO_UPDATE_REQUEST_LIST_001.md) | 정보 수정 요청 목록 조회 | `GET /api/v1/infos/update-requests` |
 | [INFO_UPDATE_REQUEST_DETAIL_001](info/INFO_UPDATE_REQUEST_DETAIL_001.md) | 정보 수정 요청 상세 조회 | `GET /api/v1/infos/update-requests/{requestId}` |
 | [INFO_UPDATE_REQUEST_SUBMIT_001](info/INFO_UPDATE_REQUEST_SUBMIT_001.md) | 정보 수정 요청 제출 | `POST /api/v1/infos/{infoId}/update-requests` |
