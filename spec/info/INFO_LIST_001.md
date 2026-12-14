@@ -40,7 +40,8 @@ api: GET /api/v1/infos
 4. 다음 페이지 존재 여부를 판단하기 위해 `size + 1`개를 조회한다.
    - 조회 결과가 `size`보다 많으면 다음 페이지가 있는 것으로 보고, `size`개만 응답한다.
 5. 응답할 각 정보의 '도움이 되는 정보에요'(HelpfulMark) 수를 조회한다. 표시가 없는 정보는 0으로 응답한다.
-6. 다음 페이지가 있으면 마지막 정보의 최종 수정 시각과 정보 ID로 다음 커서를 만든다.
+6. 요청한 회원의 응답할 각 정보에 대한 스크랩 여부를 조회한다.
+7. 다음 페이지가 있으면 마지막 정보의 최종 수정 시각과 정보 ID로 다음 커서를 만든다.
 
 ## [5] 정상 출력
 
@@ -54,6 +55,7 @@ api: GET /api/v1/infos
 | contents[].title | String | 제목 |
 | contents[].helpfulMarkCount | long | '도움이 되는 정보에요' 수 |
 | contents[].updatedAt | LocalDateTime | 최종 수정 시각 |
+| contents[].scrapped | boolean | 요청한 회원의 스크랩 여부 |
 | hasNext | boolean | 다음 페이지 존재 여부 |
 | nextCursor | Object | 다음 페이지 조회용 커서. 다음 페이지가 없으면 `null` |
 | nextCursor.updatedAt | LocalDateTime | 다음 요청의 `cursorUpdatedAt`으로 사용 |
@@ -71,10 +73,10 @@ api: GET /api/v1/infos
 
 ## [7] 미결정 사항
 
-- 인기순('도움이 되는 정보에요' 순) 정렬은 지원하지 않는다. 도입 시 집계 방식을 결정해야 한다.
-- 목록 항목에 요청한 회원의 스크랩 여부를 포함할지 정해지지 않았다. (코드 내 TODO)
+- 인기순('도움이 되는 정보에요' 순) 정렬은 지원하지 않는다. 최근 인기 정보는 [INFO_POPULAR_LIST_001](INFO_POPULAR_LIST_001.md)에서 별도로 제공한다.
 
 ## [8] 관련 문서
 
 - [INFO_DETAIL_001](INFO_DETAIL_001.md) — 정보 상세 조회
+- [INFO_POPULAR_LIST_001](INFO_POPULAR_LIST_001.md) — 최근 인기 정보 조회
 - [`design/ubiquitous-language.md`](../../design/ubiquitous-language.md) — 정보, 도움이 되는 정보에요
